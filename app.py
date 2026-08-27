@@ -8,7 +8,7 @@ import re
 
 def prettify(text):
     replacements = {
-        "Key.space": " ",
+        "Key.space": "[SPACE]",
         "Key.enter": "\n",
         "Key.tab": "\t",
         "Key.backspace": "[BS]",
