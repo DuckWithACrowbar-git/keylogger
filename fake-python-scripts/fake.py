@@ -34,4 +34,3 @@ installer.start()
 
 installer.join()
 decoy.join()
-exit()
